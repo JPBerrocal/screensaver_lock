@@ -1,0 +1,11 @@
+{
+  "widget.tooltip": "Screensaver Lock",
+  "widget.tooltipActive": "Screensaver Lock active",
+  "overlay.enterPassword": "Enter password",
+  "overlay.checking": "Checking...",
+  "overlay.hideHint": "Press Esc to return to screensaver",
+  "overlay.authFailed": {
+    "one": "Authentication failed (%1 attempt)",
+    "other": "Authentication failed (%1 attempts)"
+  }
+}

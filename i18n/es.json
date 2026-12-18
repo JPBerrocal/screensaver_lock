@@ -1,0 +1,11 @@
+{
+  "widget.tooltip": "Protector de pantalla con contraseña",
+  "widget.tooltipActive": "Protector de pantalla bloqueado",
+  "overlay.enterPassword": "Ingresa tu contraseña",
+  "overlay.checking": "Verificando...",
+  "overlay.hideHint": "Pulsa Esc para volver al protector",
+  "overlay.authFailed": {
+    "one": "Contraseña incorrecta (%1 intento)",
+    "other": "Contraseña incorrecta (%1 intentos)"
+  }
+}

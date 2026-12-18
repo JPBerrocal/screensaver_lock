@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "jpberrocal.screensaver-lock",
+  "name": "Screensaver Lock",
+  "version": "1.0.0",
+  "author": "jpberrocal",
+  "description": "Launch the system screensaver with password protection without triggering system lock or idle",
+  "kinds": [
+    "service",
+    "bar-widget"
+  ],
+  "keepLoaded": true,
+  "entryPoints": {
+    "service": "Service.qml",
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Screensaver Lock",
+    "description": "Launch the system screensaver with password unlock",
+    "category": "Security",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
